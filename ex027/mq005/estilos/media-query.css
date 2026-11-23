@@ -1,0 +1,30 @@
+@charset "UTF-8";
+
+@media screen and (min-width: 853px){
+    span#menu{
+        display: none;
+    }
+    menu{
+        display: block;
+    }
+    menu > ul > li{
+        display: inline-block;
+    }
+    main{
+        width: 768px;
+    }
+}
+@media screen and (min-width: 768px) {
+        span#menu{
+        display: none;
+    }
+    menu{
+        display: block;
+    }
+    menu > ul > li{
+        display: inline-block;
+    }
+    main{
+        width: 700px;
+}
+}
