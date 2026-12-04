@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centralização com FlexBox</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+
+        }
+        body{
+            background-color: aqua;
+
+        }
+        main{
+            background-color: lightgreen;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        section{
+            background-color: lightsalmon;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section>
+            <h1>Tela de login</h1>
+            <p>Seja bem vindo a sua conta</p>
+            <label for="inome">Nome</label> <input type="text" name="nome" id="inome">
+            <label for="isenha">Senha</label><input type="password" name="senha" id="isenha">
+            <button type="submit">Cadastrar</button> <button type="reset">Excluir</button>
+        </section>
+    </main>
+</body>
+</html>
